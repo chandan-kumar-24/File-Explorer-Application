@@ -285,7 +285,7 @@ This project demonstrates:
 
 ## Developer Information
 
-**Developer:** Chandan Kumar Sahu
+**Developer:** Chandan Kumar
 **Role:** C++ Developer
 **Platform:** Ubuntu (Linux)
 **Compiler:** g++ (GNU C++ Compiler)
